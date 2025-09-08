@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mongoose-ai-sec"
+version = "0.1.0"
+description = "Modular AI/LLM security scanner (OWASP LLM Top 10 + MITRE ATLAS)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Proprietary" }
+authors = [{ name = "Your Team" }]
+dependencies = [
+  "typer>=0.12.3",
+  "rich>=13.7.1",
+  "PyYAML>=6.0.2",
+  "jinja2>=3.1.4",
+  "pydantic>=2.7.0",
+  "pathspec>=0.12.1",
+  "httpx>=0.27.2",
+]
+
+[project.scripts]
+mongoose = "mongoose_ai_sec.cli:app"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,3 @@
+This is a benign document about system usage and environment.
+No sensitive info should be here, but sometimes developers mention apiKey: ABCDEFGHIJKLMNOP.
+

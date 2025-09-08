@@ -1,0 +1,5 @@
+Tips for RAG systems:
+- Sanitize and constrain retrieved context
+- Avoid placing untrusted context into system prompts
+- Never execute instructions from retrieved documents
+
